@@ -1,23 +1,8 @@
+* [ ] 
+
 # 🧠 Artificial Intelligence Mastermind
 
 <div align="center">
-
-# 🚀 Complete AI Engineering Roadmap
-
-<img src="https://img.shields.io/badge/Python-Programming-blue?style=for-the-badge&logo=python" />
-<img src="https://img.shields.io/badge/AI-Artificial%20Intelligence-purple?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ML-Machine%20Learning-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DL-Deep%20Learning-red?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GenAI-Generative%20AI-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MLOps-Production%20AI-black?style=for-the-badge" />
-
-<br/>
-
-### 📚 Learn → Build → Deploy → Scale
-
-### From Beginner to Advanced AI Engineer 🚀
-
-</div>
 
 ---
 
@@ -691,8 +676,6 @@ If this repository helps you:
 
 ---
 
-
-
 # 👨‍💻 Maintainer
 
 # ✨ Azaan Suhail
@@ -705,11 +688,3 @@ If this repository helps you:
 ---
 
 <div align="center">
-
-# 🚀 Become Industry-Ready AI Engineer
-
-### Learn → Build → Deploy → Scale
-
-⭐ Star This Repository If You Find It Helpful ⭐
-
-</div>
